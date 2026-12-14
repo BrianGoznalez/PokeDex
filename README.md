@@ -20,6 +20,8 @@ flowchart LR
 ## Bocetos
 Idea inicial: buscador y filtro arriba, Pokémon en cuadrícula y detalle en un panel inferior.
 
+![Bocetos](docs/bocetos.svg)
+
 ## Wireframes
 ```
  Lista                      Detalle
@@ -35,7 +37,7 @@ Idea inicial: buscador y filtro arriba, Pokémon en cuadrícula y detalle en un 
 ```
 
 ## Mockups
-_Pendiente: insertar imágenes._
+![Mockups](docs/mockups.svg)
 
 ## Capturas de la implementación
 _Pendiente: claro, oscuro, color dinámico, búsqueda, filtro y detalle._
